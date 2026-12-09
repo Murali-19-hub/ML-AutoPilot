@@ -1,21 +1,54 @@
-# ML AutoPilot — Machine Learning Automation
+🤖 ML AutoPilot
+Automate. Explore. Predict.
 
-An **Aurora Glass** end-to-end **Machine Learning Automation** dashboard built with **Streamlit**, **Scikit-Learn**, and **Plotly**.
+ML AutoPilot is an end-to-end Machine Learning automation tool built with Python and Streamlit. It simplifies the machine learning workflow by combining data exploration, preprocessing, model training, comparison, and evaluation in one interactive dashboard.
 
-## Features
+✨ Features
+Dataset Upload: Supports CSV, Excel, JSON, Parquet, SQLite, and several other formats.
+Exploratory Data Analysis: Analyze data distributions, statistics, correlations, and missing values.
+Data Preprocessing: Handle missing values, scale numerical features, and encode categorical variables.
+Model Training: Train classification and regression models.
+Model Comparison: Compare algorithms using multiple evaluation metrics.
+Hyperparameter Tuning: Optimize models using GridSearchCV and RandomizedSearchCV.
+Cross-Validation: Evaluate model performance through cross-validation.
+Interactive Visualizations: Explore insights using Plotly charts.
+Model Export: Download trained machine learning models.
+Prediction: Generate predictions on new datasets.
+PDF Reports: Download model performance reports.
+🛠️ Tech Stack
+Python
+Streamlit
+Pandas
+NumPy
+Scikit-learn
+Plotly
+Joblib
+XGBoost
+LightGBM
+🚀 Installation & Setup
+Prerequisites
+Python 3.11
+pip
+1. Clone the repository
+git clone https://github.com/YOUR_USERNAME/ML-AutoPilot.git
 
-1. **Aurora Glass UI & Pipeline Stepper**: Frosted glassmorphic cards, animated SVG neural header, 4-tile live telemetry strip, and a real-time 8-step vertical pipeline progress tracker.
-2. **Multi-Format Upload & Sample Datasets**: Upload CSV, Excel, JSON/JSONL, Parquet, Feather, SQLite, or ZIP datasets — or try built-in *Credit Default*, *House Prices*, and *Customer Churn* datasets.
-3. **Data Overview & Visual EDA**: Preview, summary statistics, missing value chart, schema inspector, target rate donut, distributions, scatter relationships, and correlation heatmap.
-4. **Cleaning, Preprocessing & Train-Test Split**: Duplicate removal, IQR outlier clipping, numeric/categorical imputation, scaling (`StandardScaler`, `MinMaxScaler`, `RobustScaler`), encoding (`One-Hot`, `Ordinal`), and interactive train-test split donut.
-5. **Model Selection & Hyperparameter Tuning**: Train individual algorithms or compare all models via cross-validation, then tune with `GridSearchCV` or `RandomizedSearchCV`.
-6. **Results Summary & Live Prediction**: Gauge meter, KPI metrics, confusion matrix, ROC curve, permutation feature importance, downloadable HTML/PDF reports, `.joblib` pipeline export, and live single-row or batch predictions.
+2. Navigate to the project directory
+cd ML-AutoPilot
 
-## Quick Start
-
-```bash
+3. Install dependencies
 pip install -r requirements.txt
-streamlit run app.py
-```
 
-Or on Windows, double-click `run.bat` (or run `python app.py`).
+4. Run the application
+streamlit run app.py
+
+Open the local URL displayed in your terminal to access the application.
+
+📂 Project Structure
+ML-AutoPilot/
+│
+├── app.py
+├── requirements.txt
+└── README.md
+
+🎯 Project Objective
+ML AutoPilot aims to simplify and automate repetitive machine learning tasks, making it easier to explore datasets, prepare data, experiment with algorithms, evaluate models, and generate predictions through a single interactive platform.
